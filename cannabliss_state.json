@@ -13310,69 +13310,474 @@
           "1P2g6CN7xWsm8A2CsLHXxP"
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T19:33:28.509722+00:00",
+      "track_ids": [
+        "2Ike8PM0QWeAMeBxM8b7pY",
+        "6YPqcB7p4P2YQhsqjX9Kal",
+        "3V1MhUIvoXig2YrrBg0gJH",
+        "4IAWZw00ZI9DLKDjesx86u",
+        "1zZ7vl1amOLI4GE5oUn0YB",
+        "4I2YjaR8hxlV2He2diJN4E",
+        "2Etr2lwZnCK491mU5dHIDD",
+        "6McT4l96SWJIfeGtxsQw15",
+        "5AGQSF0ytihJyt96K5vW9d",
+        "4hqYSmz7ZNXPJwhiNDV3hb",
+        "6s3fRCeYOdwKDCrC9jI9wT",
+        "2zyOvwdn3gIZaZQpajXxPa",
+        "0FKFhDtA6r3vw8UPQkESCf",
+        "2AxxfzxsozTmBL2qUPQVRX",
+        "1WWAozjG8X7wI4MLX6tTCB",
+        "0F7HVf7YOwQPj2erG8URiA",
+        "3wRRccJI9TWamHC8jlMHlA",
+        "0YkJU6TjjwzsVXUPRIO0DB",
+        "1Jm1I3APcmVz3MqPr5vfTx",
+        "3RBGG1be9aBaSvjnw6ABkh",
+        "4s0o8TJHfX9LLHa0umnOzT",
+        "3MjH6BHizNyl8yd3owINuC",
+        "1muR6CRm9uQ76HaJ7YBQaa",
+        "3Cf5s3N0DR1WBi36auyyDa",
+        "4aAoJzg1L7TRWPNsuPzZD4",
+        "4JKUjx4Ehx2b9NRylEUD0w",
+        "4gqiqFLRPO1tgOApWCAP7s",
+        "6zSpb8dQRaw0M1dK8PBwQz",
+        "7zEFlNUIg4Rv3qhnVvurlI",
+        "2H1yryyX0T1GHtN6JzaoLK",
+        "0H9KUp0A9qCJQKBrXOt8l8",
+        "26Mg3yHFBgZSECq6itb8dX",
+        "1560osUcXrnov6yuOjXvc1",
+        "0bSx4yauJp3lHRRwYMlwla",
+        "2LMK2xLfWLKbfjZgtBWByM",
+        "1Oj4UgoSBQWUPaUVakr8sc",
+        "6F5ovHGMcDwltX8GLgcDvt",
+        "5H8ZaA6z9uDvBNYEy7NsgR",
+        "1F1QmI8TMHir9SUFrooq5F",
+        "4AgFz88NHRADgVAV2MzOSq",
+        "4Jtd2uIBBdAl5bOaLVIlNV",
+        "59PK68hbhNDJ974UVE46UK",
+        "1MBoWQAUEzMkRtbbFKbtXb",
+        "0sVAsg0GP4JZHKn1Ohsiw0",
+        "6ZthdsKjWtiCxnxbhs74vF",
+        "32PXNAUnXYTot2E1qYsTPX",
+        "5m7sf4hPlvHByTBbyRNrd1",
+        "4JsTX2WkPcdDTWbchQJuko",
+        "14SXGjPyrx7e22Ocpc2peQ",
+        "5a0bIwYh1vc2afXYNkHjUI",
+        "1i3GCSvGLkE92kLo1UcC9J",
+        "1QrtyTLimYC6Rtkzlxqvfl",
+        "3ScHXyfKl7ZdlgeAyS340n",
+        "2QrLrUqdSg5njDVEqq5QFp",
+        "2AjiiN73Kzw721XSsy2FOu",
+        "20cre5t6pqsZPCF794uJpT",
+        "08DdQe8ybw5ya8ZMeYXkIu",
+        "3GbhZOGi7PIDNhtTlPHPk2",
+        "2JbSl4JFXuiVNLvE1vGgtj",
+        "5gNlATyRF6U7pw42VZ0WkI",
+        "5cHNu3PdUbZZnnZaziayr5",
+        "1d9NF9D6HgLWvGQyPrYE98",
+        "5u1vw4nmCG8iuerg6ppBf0",
+        "4QYRXza1ZCsCGRl6VnfN2G",
+        "4HCOHRCSQelz2GPX8iTamO",
+        "0u0923PK30KGWR6BeINSYS",
+        "29USgREdEXy48zHm3OnhAZ",
+        "0qc4EOJHNO4dczQwDFCLcJ",
+        "1aBI7y4ojdL48CSib7vyNr",
+        "1Dcfp94Bmjnih9IYD6qV6K",
+        "3L0HZpTfA8LNlG0oFqoi6v",
+        "2Zro7JqN8o8d2tQvxC6aCL",
+        "403DF4o81RjXc1BwwF8MgP",
+        "7C9Bcp8XgBqdetAyvp5Vms",
+        "0JXXNGljqupsJaZsgSbMZV",
+        "00pOvRr0YGhRQfoY6nSPm9",
+        "5UNo2nitxVTkBA9QYmnHJx",
+        "0vkT3Lz1Ojv1pTmyfdaHlE",
+        "5xHbllWdvBHs6LGAWVk3Hl",
+        "3e90JC8EKLsSDUHmPpxkfp",
+        "6UbfuPifNmblRiaE8vQ08U",
+        "7rgvhF2a3WjRkRtx2lndyc",
+        "2vFlcPghbk9D4omnCgKnxP",
+        "1Du1gIiBziiR6SUx3gnSvr",
+        "5KJwFcJc0m1u4F8mVkwT5Y",
+        "0LDuxGpxvtnfERsY0aVSC5",
+        "1SVhTS4l0sLFsP2Abme05l",
+        "3SZqA7rQvROJsCbUu2v0xa",
+        "7zoVtzzASRtacCvgQKLFaS",
+        "1H1a19fMep8pEr1XCy6t7x",
+        "6cbVp9abjjESjHgqjM1bWm",
+        "1jVjOcs7QeQZJXScbqvofI",
+        "0Z4RKWyyklQUoHCYFzEPKo",
+        "3tAz11FTj3uyc1ronoSbil",
+        "3lcC9CnN7Rpo1ugATzmYjY",
+        "7uKcScNXuO3MWw6LowBjW1",
+        "1UsPflAuWTNteFUPJAJe8E",
+        "1P2g6CN7xWsm8A2CsLHXxP",
+        "4aTgB7wv2my0zci7gOqa5A",
+        "0tGhQm627q0UTFXCwkgrJg"
+      ],
+      "new_track_count": 13,
+      "summary": {
+        "update_mode": [
+          "major"
+        ],
+        "added": [
+          "4hqYSmz7ZNXPJwhiNDV3hb",
+          "1WWAozjG8X7wI4MLX6tTCB",
+          "0F7HVf7YOwQPj2erG8URiA",
+          "3wRRccJI9TWamHC8jlMHlA",
+          "0YkJU6TjjwzsVXUPRIO0DB",
+          "1Jm1I3APcmVz3MqPr5vfTx",
+          "3RBGG1be9aBaSvjnw6ABkh",
+          "4s0o8TJHfX9LLHa0umnOzT",
+          "3MjH6BHizNyl8yd3owINuC",
+          "1muR6CRm9uQ76HaJ7YBQaa",
+          "3Cf5s3N0DR1WBi36auyyDa",
+          "4aTgB7wv2my0zci7gOqa5A",
+          "0tGhQm627q0UTFXCwkgrJg"
+        ],
+        "promoted": [
+          "2Ike8PM0QWeAMeBxM8b7pY",
+          "3V1MhUIvoXig2YrrBg0gJH",
+          "2Etr2lwZnCK491mU5dHIDD",
+          "6McT4l96SWJIfeGtxsQw15",
+          "0vkT3Lz1Ojv1pTmyfdaHlE",
+          "5xHbllWdvBHs6LGAWVk3Hl",
+          "3e90JC8EKLsSDUHmPpxkfp",
+          "6UbfuPifNmblRiaE8vQ08U",
+          "7rgvhF2a3WjRkRtx2lndyc",
+          "2vFlcPghbk9D4omnCgKnxP",
+          "1Du1gIiBziiR6SUx3gnSvr",
+          "5KJwFcJc0m1u4F8mVkwT5Y",
+          "0LDuxGpxvtnfERsY0aVSC5",
+          "5AGQSF0ytihJyt96K5vW9d",
+          "1SVhTS4l0sLFsP2Abme05l",
+          "3SZqA7rQvROJsCbUu2v0xa",
+          "7zoVtzzASRtacCvgQKLFaS",
+          "1H1a19fMep8pEr1XCy6t7x",
+          "6cbVp9abjjESjHgqjM1bWm",
+          "1jVjOcs7QeQZJXScbqvofI",
+          "0Z4RKWyyklQUoHCYFzEPKo",
+          "3tAz11FTj3uyc1ronoSbil",
+          "3lcC9CnN7Rpo1ugATzmYjY",
+          "7uKcScNXuO3MWw6LowBjW1",
+          "1UsPflAuWTNteFUPJAJe8E",
+          "1P2g6CN7xWsm8A2CsLHXxP",
+          "1zZ7vl1amOLI4GE5oUn0YB",
+          "2AxxfzxsozTmBL2qUPQVRX"
+        ],
+        "held": [
+          "6s3fRCeYOdwKDCrC9jI9wT",
+          "2zyOvwdn3gIZaZQpajXxPa",
+          "0FKFhDtA6r3vw8UPQkESCf",
+          "7C9Bcp8XgBqdetAyvp5Vms",
+          "0JXXNGljqupsJaZsgSbMZV",
+          "00pOvRr0YGhRQfoY6nSPm9",
+          "5UNo2nitxVTkBA9QYmnHJx"
+        ],
+        "shifted_down": [
+          "6YPqcB7p4P2YQhsqjX9Kal",
+          "4IAWZw00ZI9DLKDjesx86u",
+          "4I2YjaR8hxlV2He2diJN4E",
+          "4aAoJzg1L7TRWPNsuPzZD4",
+          "4JKUjx4Ehx2b9NRylEUD0w",
+          "4gqiqFLRPO1tgOApWCAP7s",
+          "6zSpb8dQRaw0M1dK8PBwQz",
+          "7zEFlNUIg4Rv3qhnVvurlI",
+          "2H1yryyX0T1GHtN6JzaoLK",
+          "0H9KUp0A9qCJQKBrXOt8l8",
+          "26Mg3yHFBgZSECq6itb8dX",
+          "1560osUcXrnov6yuOjXvc1",
+          "0bSx4yauJp3lHRRwYMlwla",
+          "2LMK2xLfWLKbfjZgtBWByM",
+          "1Oj4UgoSBQWUPaUVakr8sc",
+          "6F5ovHGMcDwltX8GLgcDvt",
+          "5H8ZaA6z9uDvBNYEy7NsgR",
+          "1F1QmI8TMHir9SUFrooq5F",
+          "4AgFz88NHRADgVAV2MzOSq",
+          "4Jtd2uIBBdAl5bOaLVIlNV",
+          "59PK68hbhNDJ974UVE46UK",
+          "1MBoWQAUEzMkRtbbFKbtXb",
+          "0sVAsg0GP4JZHKn1Ohsiw0",
+          "6ZthdsKjWtiCxnxbhs74vF",
+          "32PXNAUnXYTot2E1qYsTPX",
+          "5m7sf4hPlvHByTBbyRNrd1",
+          "4JsTX2WkPcdDTWbchQJuko",
+          "14SXGjPyrx7e22Ocpc2peQ",
+          "5a0bIwYh1vc2afXYNkHjUI",
+          "1i3GCSvGLkE92kLo1UcC9J",
+          "1QrtyTLimYC6Rtkzlxqvfl",
+          "3ScHXyfKl7ZdlgeAyS340n",
+          "2QrLrUqdSg5njDVEqq5QFp",
+          "2AjiiN73Kzw721XSsy2FOu",
+          "20cre5t6pqsZPCF794uJpT",
+          "08DdQe8ybw5ya8ZMeYXkIu",
+          "3GbhZOGi7PIDNhtTlPHPk2",
+          "2JbSl4JFXuiVNLvE1vGgtj",
+          "5gNlATyRF6U7pw42VZ0WkI",
+          "5cHNu3PdUbZZnnZaziayr5",
+          "1d9NF9D6HgLWvGQyPrYE98",
+          "5u1vw4nmCG8iuerg6ppBf0",
+          "4QYRXza1ZCsCGRl6VnfN2G",
+          "4HCOHRCSQelz2GPX8iTamO",
+          "0u0923PK30KGWR6BeINSYS",
+          "29USgREdEXy48zHm3OnhAZ",
+          "0qc4EOJHNO4dczQwDFCLcJ",
+          "1aBI7y4ojdL48CSib7vyNr",
+          "1Dcfp94Bmjnih9IYD6qV6K",
+          "3L0HZpTfA8LNlG0oFqoi6v",
+          "2Zro7JqN8o8d2tQvxC6aCL",
+          "403DF4o81RjXc1BwwF8MgP"
+        ],
+        "removed": [
+          "5DYD4zlGiFlkpLaf2Bk8Vl",
+          "1crMjhqEWtGm2anv63bkmO",
+          "2yS6i6FNnc9kTSlgcRQoQm",
+          "7G8fTbWDo5iuhyfrrYT6Ch",
+          "7mEjs3K2VjMmQ9hxCr454q",
+          "4ZNM7r3IbFeJLGouDG79ze",
+          "5hGnrxC9mJHSZolU7DZPiA",
+          "5VygdJWSHKEuv0F7P8Yzhq",
+          "3DqOJ2BoddzZpNdty3okJH",
+          "5EtJ3keh0umOlQ0kHXvNIS",
+          "1OWBh1eVxUdA1Z6UA8r4nh",
+          "22NHkFYbgxB2Zirj29Gbp8",
+          "29UNyuj5fKeE542SZ4L1rz",
+          "3OORhRpIhCk21HaJwMAp5t",
+          "0ojEn2GpidI32hiVF5nblj"
+        ],
+        "fresh_front_added": [
+          "1zZ7vl1amOLI4GE5oUn0YB",
+          "2Etr2lwZnCK491mU5dHIDD",
+          "6McT4l96SWJIfeGtxsQw15",
+          "5AGQSF0ytihJyt96K5vW9d",
+          "4hqYSmz7ZNXPJwhiNDV3hb"
+        ],
+        "retained": [
+          "6YPqcB7p4P2YQhsqjX9Kal",
+          "2Ike8PM0QWeAMeBxM8b7pY",
+          "4IAWZw00ZI9DLKDjesx86u",
+          "4I2YjaR8hxlV2He2diJN4E",
+          "4aAoJzg1L7TRWPNsuPzZD4",
+          "3V1MhUIvoXig2YrrBg0gJH",
+          "4JKUjx4Ehx2b9NRylEUD0w",
+          "4gqiqFLRPO1tgOApWCAP7s",
+          "6zSpb8dQRaw0M1dK8PBwQz",
+          "7zEFlNUIg4Rv3qhnVvurlI",
+          "6s3fRCeYOdwKDCrC9jI9wT",
+          "2zyOvwdn3gIZaZQpajXxPa",
+          "0FKFhDtA6r3vw8UPQkESCf",
+          "2H1yryyX0T1GHtN6JzaoLK",
+          "2Etr2lwZnCK491mU5dHIDD",
+          "0H9KUp0A9qCJQKBrXOt8l8",
+          "26Mg3yHFBgZSECq6itb8dX",
+          "1560osUcXrnov6yuOjXvc1",
+          "0bSx4yauJp3lHRRwYMlwla",
+          "2LMK2xLfWLKbfjZgtBWByM",
+          "1Oj4UgoSBQWUPaUVakr8sc",
+          "6F5ovHGMcDwltX8GLgcDvt",
+          "5H8ZaA6z9uDvBNYEy7NsgR",
+          "1F1QmI8TMHir9SUFrooq5F",
+          "4AgFz88NHRADgVAV2MzOSq",
+          "4Jtd2uIBBdAl5bOaLVIlNV",
+          "59PK68hbhNDJ974UVE46UK",
+          "1MBoWQAUEzMkRtbbFKbtXb",
+          "0sVAsg0GP4JZHKn1Ohsiw0",
+          "6ZthdsKjWtiCxnxbhs74vF",
+          "32PXNAUnXYTot2E1qYsTPX",
+          "5m7sf4hPlvHByTBbyRNrd1",
+          "4JsTX2WkPcdDTWbchQJuko",
+          "14SXGjPyrx7e22Ocpc2peQ",
+          "5a0bIwYh1vc2afXYNkHjUI",
+          "1i3GCSvGLkE92kLo1UcC9J",
+          "1QrtyTLimYC6Rtkzlxqvfl",
+          "3ScHXyfKl7ZdlgeAyS340n",
+          "2QrLrUqdSg5njDVEqq5QFp",
+          "2AjiiN73Kzw721XSsy2FOu",
+          "20cre5t6pqsZPCF794uJpT",
+          "08DdQe8ybw5ya8ZMeYXkIu",
+          "3GbhZOGi7PIDNhtTlPHPk2",
+          "2JbSl4JFXuiVNLvE1vGgtj",
+          "5gNlATyRF6U7pw42VZ0WkI",
+          "5cHNu3PdUbZZnnZaziayr5",
+          "1d9NF9D6HgLWvGQyPrYE98",
+          "5u1vw4nmCG8iuerg6ppBf0",
+          "4QYRXza1ZCsCGRl6VnfN2G",
+          "4HCOHRCSQelz2GPX8iTamO",
+          "0u0923PK30KGWR6BeINSYS",
+          "29USgREdEXy48zHm3OnhAZ",
+          "0qc4EOJHNO4dczQwDFCLcJ",
+          "1aBI7y4ojdL48CSib7vyNr",
+          "1Dcfp94Bmjnih9IYD6qV6K",
+          "3L0HZpTfA8LNlG0oFqoi6v",
+          "2Zro7JqN8o8d2tQvxC6aCL",
+          "403DF4o81RjXc1BwwF8MgP",
+          "7C9Bcp8XgBqdetAyvp5Vms",
+          "0JXXNGljqupsJaZsgSbMZV",
+          "00pOvRr0YGhRQfoY6nSPm9",
+          "5UNo2nitxVTkBA9QYmnHJx",
+          "6McT4l96SWJIfeGtxsQw15",
+          "0vkT3Lz1Ojv1pTmyfdaHlE",
+          "5xHbllWdvBHs6LGAWVk3Hl",
+          "3e90JC8EKLsSDUHmPpxkfp",
+          "6UbfuPifNmblRiaE8vQ08U",
+          "7rgvhF2a3WjRkRtx2lndyc",
+          "2vFlcPghbk9D4omnCgKnxP",
+          "1Du1gIiBziiR6SUx3gnSvr",
+          "5KJwFcJc0m1u4F8mVkwT5Y",
+          "0LDuxGpxvtnfERsY0aVSC5",
+          "5AGQSF0ytihJyt96K5vW9d",
+          "1SVhTS4l0sLFsP2Abme05l",
+          "3SZqA7rQvROJsCbUu2v0xa",
+          "7zoVtzzASRtacCvgQKLFaS",
+          "1H1a19fMep8pEr1XCy6t7x",
+          "6cbVp9abjjESjHgqjM1bWm",
+          "1jVjOcs7QeQZJXScbqvofI",
+          "0Z4RKWyyklQUoHCYFzEPKo",
+          "3tAz11FTj3uyc1ronoSbil",
+          "3lcC9CnN7Rpo1ugATzmYjY",
+          "7uKcScNXuO3MWw6LowBjW1",
+          "1UsPflAuWTNteFUPJAJe8E",
+          "1P2g6CN7xWsm8A2CsLHXxP",
+          "1zZ7vl1amOLI4GE5oUn0YB",
+          "2AxxfzxsozTmBL2qUPQVRX"
+        ],
+        "total_changed": [
+          "108"
+        ],
+        "queued_for_future": [
+          "Nerves \u2014 eligible 2026-10-26",
+          "Valley Serpent \u2014 eligible 2026-10-26",
+          "California Girls \u2014 eligible 2026-10-26",
+          "Glimmer (VVS) \u2014 eligible 2026-11-16",
+          "Hot \u2014 eligible 2026-11-16",
+          "YES \u2014 eligible 2026-12-07",
+          "DA BUSINESS \u2014 eligible 2026-12-07",
+          "Now Or Never - Bonus Track \u2014 eligible 2026-12-07",
+          "The Garden State Groove \u2014 eligible 2026-12-07",
+          "DANCE NOW \u2014 eligible 2026-12-07",
+          "Don't Forget 'Em (Remix) [feat. Kanye West] \u2014 eligible 2026-12-07",
+          "4Loko \u2014 eligible 2026-12-07",
+          "Narcissist (feat. Viuta) \u2014 eligible 2026-12-07",
+          "Party With The Boys \u2014 eligible 2026-12-07",
+          "Globetrotters \u2014 eligible 2026-12-07",
+          "AHH YEA \u2014 eligible 2026-12-07",
+          "It's O.K. \u2014 eligible 2026-12-07"
+        ],
+        "queue_promoted": [
+          "savior",
+          "BAGDAD - Cap.7: Liturgia"
+        ],
+        "queue_captured": []
+      },
+      "zones": {
+        "fresh_front": [
+          "2Ike8PM0QWeAMeBxM8b7pY",
+          "6YPqcB7p4P2YQhsqjX9Kal",
+          "3V1MhUIvoXig2YrrBg0gJH",
+          "4IAWZw00ZI9DLKDjesx86u",
+          "1zZ7vl1amOLI4GE5oUn0YB",
+          "4I2YjaR8hxlV2He2diJN4E",
+          "2Etr2lwZnCK491mU5dHIDD",
+          "6McT4l96SWJIfeGtxsQw15",
+          "5AGQSF0ytihJyt96K5vW9d",
+          "4hqYSmz7ZNXPJwhiNDV3hb"
+        ],
+        "body": [
+          "6s3fRCeYOdwKDCrC9jI9wT",
+          "2zyOvwdn3gIZaZQpajXxPa",
+          "0FKFhDtA6r3vw8UPQkESCf",
+          "2AxxfzxsozTmBL2qUPQVRX",
+          "1WWAozjG8X7wI4MLX6tTCB",
+          "0F7HVf7YOwQPj2erG8URiA",
+          "3wRRccJI9TWamHC8jlMHlA",
+          "0YkJU6TjjwzsVXUPRIO0DB",
+          "1Jm1I3APcmVz3MqPr5vfTx",
+          "3RBGG1be9aBaSvjnw6ABkh",
+          "4s0o8TJHfX9LLHa0umnOzT",
+          "3MjH6BHizNyl8yd3owINuC",
+          "1muR6CRm9uQ76HaJ7YBQaa",
+          "3Cf5s3N0DR1WBi36auyyDa",
+          "4aAoJzg1L7TRWPNsuPzZD4",
+          "4JKUjx4Ehx2b9NRylEUD0w",
+          "4gqiqFLRPO1tgOApWCAP7s",
+          "6zSpb8dQRaw0M1dK8PBwQz",
+          "7zEFlNUIg4Rv3qhnVvurlI",
+          "2H1yryyX0T1GHtN6JzaoLK",
+          "0H9KUp0A9qCJQKBrXOt8l8",
+          "26Mg3yHFBgZSECq6itb8dX",
+          "1560osUcXrnov6yuOjXvc1",
+          "0bSx4yauJp3lHRRwYMlwla",
+          "2LMK2xLfWLKbfjZgtBWByM",
+          "1Oj4UgoSBQWUPaUVakr8sc",
+          "6F5ovHGMcDwltX8GLgcDvt",
+          "5H8ZaA6z9uDvBNYEy7NsgR",
+          "1F1QmI8TMHir9SUFrooq5F",
+          "4AgFz88NHRADgVAV2MzOSq",
+          "4Jtd2uIBBdAl5bOaLVIlNV",
+          "59PK68hbhNDJ974UVE46UK",
+          "1MBoWQAUEzMkRtbbFKbtXb",
+          "0sVAsg0GP4JZHKn1Ohsiw0",
+          "6ZthdsKjWtiCxnxbhs74vF",
+          "32PXNAUnXYTot2E1qYsTPX",
+          "5m7sf4hPlvHByTBbyRNrd1",
+          "4JsTX2WkPcdDTWbchQJuko",
+          "14SXGjPyrx7e22Ocpc2peQ",
+          "5a0bIwYh1vc2afXYNkHjUI",
+          "1i3GCSvGLkE92kLo1UcC9J",
+          "1QrtyTLimYC6Rtkzlxqvfl",
+          "3ScHXyfKl7ZdlgeAyS340n",
+          "2QrLrUqdSg5njDVEqq5QFp",
+          "2AjiiN73Kzw721XSsy2FOu",
+          "20cre5t6pqsZPCF794uJpT",
+          "08DdQe8ybw5ya8ZMeYXkIu",
+          "3GbhZOGi7PIDNhtTlPHPk2",
+          "2JbSl4JFXuiVNLvE1vGgtj",
+          "5gNlATyRF6U7pw42VZ0WkI",
+          "5cHNu3PdUbZZnnZaziayr5",
+          "1d9NF9D6HgLWvGQyPrYE98",
+          "5u1vw4nmCG8iuerg6ppBf0",
+          "4QYRXza1ZCsCGRl6VnfN2G",
+          "4HCOHRCSQelz2GPX8iTamO",
+          "0u0923PK30KGWR6BeINSYS",
+          "29USgREdEXy48zHm3OnhAZ",
+          "0qc4EOJHNO4dczQwDFCLcJ",
+          "1aBI7y4ojdL48CSib7vyNr",
+          "1Dcfp94Bmjnih9IYD6qV6K",
+          "3L0HZpTfA8LNlG0oFqoi6v",
+          "2Zro7JqN8o8d2tQvxC6aCL",
+          "403DF4o81RjXc1BwwF8MgP",
+          "7C9Bcp8XgBqdetAyvp5Vms",
+          "0JXXNGljqupsJaZsgSbMZV",
+          "00pOvRr0YGhRQfoY6nSPm9",
+          "5UNo2nitxVTkBA9QYmnHJx",
+          "0vkT3Lz1Ojv1pTmyfdaHlE",
+          "5xHbllWdvBHs6LGAWVk3Hl",
+          "3e90JC8EKLsSDUHmPpxkfp",
+          "6UbfuPifNmblRiaE8vQ08U",
+          "7rgvhF2a3WjRkRtx2lndyc",
+          "2vFlcPghbk9D4omnCgKnxP",
+          "1Du1gIiBziiR6SUx3gnSvr",
+          "5KJwFcJc0m1u4F8mVkwT5Y",
+          "0LDuxGpxvtnfERsY0aVSC5",
+          "1SVhTS4l0sLFsP2Abme05l",
+          "3SZqA7rQvROJsCbUu2v0xa",
+          "7zoVtzzASRtacCvgQKLFaS",
+          "1H1a19fMep8pEr1XCy6t7x",
+          "6cbVp9abjjESjHgqjM1bWm",
+          "1jVjOcs7QeQZJXScbqvofI",
+          "0Z4RKWyyklQUoHCYFzEPKo",
+          "3tAz11FTj3uyc1ronoSbil",
+          "3lcC9CnN7Rpo1ugATzmYjY",
+          "7uKcScNXuO3MWw6LowBjW1",
+          "1UsPflAuWTNteFUPJAJe8E",
+          "1P2g6CN7xWsm8A2CsLHXxP",
+          "4aTgB7wv2my0zci7gOqa5A",
+          "0tGhQm627q0UTFXCwkgrJg"
+        ]
+      }
     }
   ],
   "cooldown": [
-    {
-      "uri": "spotify:track:03yib980AUBlXsJ8JJz54l",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:0dxruuhJVbsSyLNkqW1Fsc",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:0wzK2m89t22oOayHYfV75U",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:1qkkE488CPJ0MIEkwOWLD3",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:2F8eiUxSGMbRYr62P27XI9",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:2Ii2eSeBxGfC57INEdlEBn",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:2ZXxRC6V6AXzMdbLQZMHSB",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:2cbsXChWQNeFMnDTrwuQJ9",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:2pg2TiYo9Rb8KeB5JjP7jS",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:44KWbTVZev3SWdv1t5UoYE",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:44ZKnfWEkp7wPs035j4Tua",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:4lH6nENd1y81jp7Yt9lTBX",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:5FxVTEpoBress37MmlMhbZ",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:5KXNgbRYbqwEFIFM0AMakg",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
-    {
-      "uri": "spotify:track:6AAYNz8jXvVlgG9IpYi42Z",
-      "removed_at": "2026-10-23T15:36:38.122058+00:00"
-    },
     {
       "uri": "spotify:track:0R2yQJOFsKqS0SsgPdWqtP",
       "removed_at": "2026-10-26T20:19:21.880844+00:00"
@@ -13680,6 +14085,66 @@
     {
       "uri": "spotify:track:7uoxGQlji7HkgIZxJOJCCE",
       "removed_at": "2026-11-27T19:47:04.347578+00:00"
+    },
+    {
+      "uri": "spotify:track:0ojEn2GpidI32hiVF5nblj",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:1OWBh1eVxUdA1Z6UA8r4nh",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:1crMjhqEWtGm2anv63bkmO",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:22NHkFYbgxB2Zirj29Gbp8",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:29UNyuj5fKeE542SZ4L1rz",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:2yS6i6FNnc9kTSlgcRQoQm",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:3DqOJ2BoddzZpNdty3okJH",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:3OORhRpIhCk21HaJwMAp5t",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:4ZNM7r3IbFeJLGouDG79ze",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:5DYD4zlGiFlkpLaf2Bk8Vl",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:5EtJ3keh0umOlQ0kHXvNIS",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:5VygdJWSHKEuv0F7P8Yzhq",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:5hGnrxC9mJHSZolU7DZPiA",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:7G8fTbWDo5iuhyfrrYT6Ch",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
+    },
+    {
+      "uri": "spotify:track:7mEjs3K2VjMmQ9hxCr454q",
+      "removed_at": "2026-12-04T19:33:28.509722+00:00"
     }
   ],
   "rotation": {
@@ -15930,7 +16395,8 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "ayybo::rizz",
         "name": "RIZZ",
-        "artists": "AYYBO"
+        "artists": "AYYBO",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:016z46SJwcRosW9Xb8JKmF": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -15947,7 +16413,8 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "bas::purge",
         "name": "Purge",
-        "artists": "Bas"
+        "artists": "Bas",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:4zyHmSSneytuFEdU2TbU7w": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -15964,7 +16431,8 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "n8::for you",
         "name": "For You",
-        "artists": "N8"
+        "artists": "N8",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:22NHkFYbgxB2Zirj29Gbp8": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -15972,7 +16440,8 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "steve lacy::oh yeah",
         "name": "oh yeah?",
-        "artists": "Steve Lacy"
+        "artists": "Steve Lacy",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:1OWBh1eVxUdA1Z6UA8r4nh": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -15980,7 +16449,8 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "steve lacy::the feeling",
         "name": "the feeling",
-        "artists": "Steve Lacy"
+        "artists": "Steve Lacy",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:5EtJ3keh0umOlQ0kHXvNIS": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -15988,14 +16458,16 @@
         "protected_until": "2026-10-30T15:07:02.619804+00:00",
         "song_key": "justice::neverender",
         "name": "Neverender - Rampa Remix",
-        "artists": "Justice, Tame Impala, Rampa, Keinemusik"
+        "artists": "Justice, Tame Impala, Rampa, Keinemusik",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:5DYD4zlGiFlkpLaf2Bk8Vl": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
         "song_key": "glass animals::your love",
         "name": "Your Love (D\u00e9j\u00e0 Vu)",
         "artists": "Glass Animals",
-        "last_featured_at": "2026-11-25T23:27:46.368596+00:00"
+        "last_featured_at": "2026-11-25T23:27:46.368596+00:00",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:3TITWQWVMO4S0R2td6Uq57": {
         "entered_at": "2026-10-16T15:07:02.619804+00:00",
@@ -16039,7 +16511,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "jessie reyez::for sixxx in the mornin",
         "name": "FOR SIXXX IN THE MORNIN (with Samara Cyn)",
-        "artists": "Jessie Reyez, Samara Cyn"
+        "artists": "Jessie Reyez, Samara Cyn",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:7mEjs3K2VjMmQ9hxCr454q": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16047,7 +16520,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "grouplove::tongue tied 2026",
         "name": "Tongue Tied 2026",
-        "artists": "GROUPLOVE, Snakehips"
+        "artists": "GROUPLOVE, Snakehips",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:5VygdJWSHKEuv0F7P8Yzhq": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16055,7 +16529,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "kid cudi::heaven at nite",
         "name": "Heaven At Nite",
-        "artists": "Kid Cudi"
+        "artists": "Kid Cudi",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:4ZNM7r3IbFeJLGouDG79ze": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16063,7 +16538,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "brothers from another::blunt talk",
         "name": "Blunt Talk (feat. Nacho Picasso & Raveena)",
-        "artists": "Brothers From Another, Nacho Picasso, Raveena"
+        "artists": "Brothers From Another, Nacho Picasso, Raveena",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:7G8fTbWDo5iuhyfrrYT6Ch": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16071,7 +16547,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "aiden altman::3am",
         "name": "3am",
-        "artists": "Aiden Altman"
+        "artists": "Aiden Altman",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:3SDqZ8HwPNtml6TpshFrHg": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16087,7 +16564,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "yg::hollywood",
         "name": "HOLLYWOOD - Diplo Remix",
-        "artists": "YG, Shoreline Mafia, OHGEESY, Diplo"
+        "artists": "YG, Shoreline Mafia, OHGEESY, Diplo",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:1crMjhqEWtGm2anv63bkmO": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16095,7 +16573,8 @@
         "protected_until": "2026-11-06T15:36:38.122058+00:00",
         "song_key": "schmarx & savvy::somebody real",
         "name": "Somebody Real",
-        "artists": "Schmarx & Savvy"
+        "artists": "Schmarx & Savvy",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:1MBoWQAUEzMkRtbbFKbtXb": {
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
@@ -16137,7 +16616,8 @@
         "entered_at": "2026-10-23T15:36:38.122058+00:00",
         "song_key": "muna::stayaway",
         "name": "Stayaway - Now, Now Remix",
-        "artists": "MUNA, Now, Now"
+        "artists": "MUNA, Now, Now",
+        "retired_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:7C9Bcp8XgBqdetAyvp5Vms": {
         "entered_at": "2026-10-26T20:19:21.880844+00:00",
@@ -16181,7 +16661,8 @@
         "entered_at": "2026-10-28T20:02:43.704813+00:00",
         "song_key": "marc moon::bora",
         "name": "Bora",
-        "artists": "Marc Moon"
+        "artists": "Marc Moon",
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:3L0HZpTfA8LNlG0oFqoi6v": {
         "entered_at": "2026-10-30T16:55:52.191247+00:00",
@@ -16198,7 +16679,7 @@
         "song_key": "iwroteasongforu::u can test me baby",
         "name": "u can test me baby",
         "artists": "iwroteasongforu",
-        "last_featured_at": "2026-12-03T16:59:46.188142+00:00"
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:4HCOHRCSQelz2GPX8iTamO": {
         "entered_at": "2026-10-30T16:55:52.191247+00:00",
@@ -16224,7 +16705,7 @@
         "song_key": "sophia stel::now ive got a lot you know",
         "name": "Now I've Got A Lot You Know",
         "artists": "Sophia Stel",
-        "last_featured_at": "2026-12-03T16:59:46.188142+00:00"
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:1aBI7y4ojdL48CSib7vyNr": {
         "entered_at": "2026-10-30T16:55:52.191247+00:00",
@@ -16302,7 +16783,7 @@
         "song_key": "a$ap rocky::shroom clouds",
         "name": "Shroom Clouds (feat. reggie & Jeremih)",
         "artists": "A$AP Rocky, reggie, Jeremih",
-        "last_featured_at": "2026-12-03T16:59:46.188142+00:00"
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:2JbSl4JFXuiVNLvE1vGgtj": {
         "entered_at": "2026-11-06T17:48:00.484376+00:00",
@@ -16346,7 +16827,7 @@
         "song_key": "sliim bambino::jugga",
         "name": "JUGGA",
         "artists": "Sliim Bambino",
-        "last_featured_at": "2026-12-03T16:59:46.188142+00:00"
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:7rgvhF2a3WjRkRtx2lndyc": {
         "entered_at": "2026-11-06T17:48:00.484376+00:00",
@@ -16389,7 +16870,8 @@
         "entered_at": "2026-11-06T17:48:00.484376+00:00",
         "song_key": "childish gambino::heartbeat",
         "name": "Heartbeat",
-        "artists": "Childish Gambino"
+        "artists": "Childish Gambino",
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:4IAWZw00ZI9DLKDjesx86u": {
         "entered_at": "2026-11-13T18:20:56.752306+00:00",
@@ -16398,7 +16880,7 @@
         "song_key": "drake::solar eclipse",
         "name": "Solar Eclipse (feat. Don Toliver)",
         "artists": "Drake, Don Toliver",
-        "last_featured_at": "2026-12-03T16:59:46.188142+00:00"
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:4JsTX2WkPcdDTWbchQJuko": {
         "entered_at": "2026-11-13T18:20:56.752306+00:00",
@@ -16500,7 +16982,8 @@
         "protected_until": "2026-12-04T18:56:56.439999+00:00",
         "song_key": "kai banks::too deep for the outro",
         "name": "Too Deep For The Outro",
-        "artists": "Kai Banks, La Reezy, Mileena"
+        "artists": "Kai Banks, La Reezy, Mileena",
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       },
       "spotify:track:26Mg3yHFBgZSECq6itb8dX": {
         "entered_at": "2026-11-20T18:56:56.439999+00:00",
@@ -16677,24 +17160,135 @@
         "song_key": "chiddy bang::talking to myself",
         "name": "Talking to Myself",
         "artists": "Chiddy Bang"
+      },
+      "spotify:track:1zZ7vl1amOLI4GE5oUn0YB": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "curator_added_at": "2026-11-28T23:06:40+00:00",
+        "protected_until": "2026-12-18T19:33:28.509722+00:00",
+        "song_key": "rosal\u00eda::bagdad",
+        "name": "BAGDAD - Cap.7: Liturgia",
+        "artists": "ROSAL\u00cdA",
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
+      },
+      "spotify:track:2AxxfzxsozTmBL2qUPQVRX": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "curator_added_at": "2026-10-05T14:06:35+00:00",
+        "protected_until": "2026-12-18T19:33:28.509722+00:00",
+        "song_key": "novulent::savior",
+        "name": "savior",
+        "artists": "Novulent"
+      },
+      "spotify:track:1WWAozjG8X7wI4MLX6tTCB": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "tobtok::no sense",
+        "name": "No Sense",
+        "artists": "Tobtok, STO CULTR"
+      },
+      "spotify:track:0F7HVf7YOwQPj2erG8URiA": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "49th & main::self sabotage",
+        "name": "Self Sabotage",
+        "artists": "49th & Main"
+      },
+      "spotify:track:3wRRccJI9TWamHC8jlMHlA": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "49th & main::catching eyes",
+        "name": "Catching Eyes",
+        "artists": "49th & Main"
+      },
+      "spotify:track:0YkJU6TjjwzsVXUPRIO0DB": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "fabolous::make me better",
+        "name": "Make Me Better",
+        "artists": "Fabolous, Ne-Yo"
+      },
+      "spotify:track:1Jm1I3APcmVz3MqPr5vfTx": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "fabolous::into you",
+        "name": "Into You (feat. Tamia) - Main Mix",
+        "artists": "Fabolous, Tamia"
+      },
+      "spotify:track:3RBGG1be9aBaSvjnw6ABkh": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "the-dream::rockin that shit",
+        "name": "Rockin' That Shit",
+        "artists": "THE-DREAM"
+      },
+      "spotify:track:4s0o8TJHfX9LLHa0umnOzT": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "lil' flip::sunshine",
+        "name": "Sunshine (feat. Lea)",
+        "artists": "Lil' Flip, Lea"
+      },
+      "spotify:track:3MjH6BHizNyl8yd3owINuC": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "eminem::tonite",
+        "name": "Tonite",
+        "artists": "Eminem"
+      },
+      "spotify:track:1muR6CRm9uQ76HaJ7YBQaa": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "gunna::made for this shit",
+        "name": "made for this shit",
+        "artists": "Gunna"
+      },
+      "spotify:track:3Cf5s3N0DR1WBi36auyyDa": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "offset::one way flight",
+        "name": "One Way Flight (feat. Tommy Richman)",
+        "artists": "Offset, Tommy Richman"
+      },
+      "spotify:track:4aTgB7wv2my0zci7gOqa5A": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "denzel curry::fla flow",
+        "name": "FLA Flow (feat. 454) [from GTAVI: The Album]",
+        "artists": "Denzel Curry, Grand Theft Auto VI, 454"
+      },
+      "spotify:track:0tGhQm627q0UTFXCwkgrJg": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "kday::as you are",
+        "name": "As You Are",
+        "artists": "KDAY"
+      },
+      "spotify:track:4hqYSmz7ZNXPJwhiNDV3hb": {
+        "entered_at": "2026-12-04T19:33:28.509722+00:00",
+        "song_key": "mez::hell nah",
+        "name": "Hell Nah",
+        "artists": "Mez, J. Cole, Anderson .Paak",
+        "last_featured_at": "2026-12-04T19:33:28.509722+00:00"
       }
     },
     "verified_order": [
-      "spotify:track:6YPqcB7p4P2YQhsqjX9Kal",
       "spotify:track:2Ike8PM0QWeAMeBxM8b7pY",
-      "spotify:track:4IAWZw00ZI9DLKDjesx86u",
-      "spotify:track:4I2YjaR8hxlV2He2diJN4E",
-      "spotify:track:4aAoJzg1L7TRWPNsuPzZD4",
+      "spotify:track:6YPqcB7p4P2YQhsqjX9Kal",
       "spotify:track:3V1MhUIvoXig2YrrBg0gJH",
+      "spotify:track:4IAWZw00ZI9DLKDjesx86u",
+      "spotify:track:1zZ7vl1amOLI4GE5oUn0YB",
+      "spotify:track:4I2YjaR8hxlV2He2diJN4E",
+      "spotify:track:2Etr2lwZnCK491mU5dHIDD",
+      "spotify:track:6McT4l96SWJIfeGtxsQw15",
+      "spotify:track:5AGQSF0ytihJyt96K5vW9d",
+      "spotify:track:4hqYSmz7ZNXPJwhiNDV3hb",
+      "spotify:track:6s3fRCeYOdwKDCrC9jI9wT",
+      "spotify:track:2zyOvwdn3gIZaZQpajXxPa",
+      "spotify:track:0FKFhDtA6r3vw8UPQkESCf",
+      "spotify:track:2AxxfzxsozTmBL2qUPQVRX",
+      "spotify:track:1WWAozjG8X7wI4MLX6tTCB",
+      "spotify:track:0F7HVf7YOwQPj2erG8URiA",
+      "spotify:track:3wRRccJI9TWamHC8jlMHlA",
+      "spotify:track:0YkJU6TjjwzsVXUPRIO0DB",
+      "spotify:track:1Jm1I3APcmVz3MqPr5vfTx",
+      "spotify:track:3RBGG1be9aBaSvjnw6ABkh",
+      "spotify:track:4s0o8TJHfX9LLHa0umnOzT",
+      "spotify:track:3MjH6BHizNyl8yd3owINuC",
+      "spotify:track:1muR6CRm9uQ76HaJ7YBQaa",
+      "spotify:track:3Cf5s3N0DR1WBi36auyyDa",
+      "spotify:track:4aAoJzg1L7TRWPNsuPzZD4",
       "spotify:track:4JKUjx4Ehx2b9NRylEUD0w",
       "spotify:track:4gqiqFLRPO1tgOApWCAP7s",
       "spotify:track:6zSpb8dQRaw0M1dK8PBwQz",
       "spotify:track:7zEFlNUIg4Rv3qhnVvurlI",
-      "spotify:track:6s3fRCeYOdwKDCrC9jI9wT",
-      "spotify:track:2zyOvwdn3gIZaZQpajXxPa",
-      "spotify:track:0FKFhDtA6r3vw8UPQkESCf",
       "spotify:track:2H1yryyX0T1GHtN6JzaoLK",
-      "spotify:track:2Etr2lwZnCK491mU5dHIDD",
       "spotify:track:0H9KUp0A9qCJQKBrXOt8l8",
       "spotify:track:26Mg3yHFBgZSECq6itb8dX",
       "spotify:track:1560osUcXrnov6yuOjXvc1",
@@ -16709,7 +17303,6 @@
       "spotify:track:59PK68hbhNDJ974UVE46UK",
       "spotify:track:1MBoWQAUEzMkRtbbFKbtXb",
       "spotify:track:0sVAsg0GP4JZHKn1Ohsiw0",
-      "spotify:track:5DYD4zlGiFlkpLaf2Bk8Vl",
       "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
       "spotify:track:32PXNAUnXYTot2E1qYsTPX",
       "spotify:track:5m7sf4hPlvHByTBbyRNrd1",
@@ -16739,25 +17332,10 @@
       "spotify:track:3L0HZpTfA8LNlG0oFqoi6v",
       "spotify:track:2Zro7JqN8o8d2tQvxC6aCL",
       "spotify:track:403DF4o81RjXc1BwwF8MgP",
-      "spotify:track:1crMjhqEWtGm2anv63bkmO",
-      "spotify:track:2yS6i6FNnc9kTSlgcRQoQm",
-      "spotify:track:7G8fTbWDo5iuhyfrrYT6Ch",
-      "spotify:track:7mEjs3K2VjMmQ9hxCr454q",
-      "spotify:track:4ZNM7r3IbFeJLGouDG79ze",
-      "spotify:track:5hGnrxC9mJHSZolU7DZPiA",
-      "spotify:track:5VygdJWSHKEuv0F7P8Yzhq",
-      "spotify:track:3DqOJ2BoddzZpNdty3okJH",
-      "spotify:track:5EtJ3keh0umOlQ0kHXvNIS",
-      "spotify:track:1OWBh1eVxUdA1Z6UA8r4nh",
-      "spotify:track:22NHkFYbgxB2Zirj29Gbp8",
-      "spotify:track:29UNyuj5fKeE542SZ4L1rz",
-      "spotify:track:3OORhRpIhCk21HaJwMAp5t",
-      "spotify:track:0ojEn2GpidI32hiVF5nblj",
       "spotify:track:7C9Bcp8XgBqdetAyvp5Vms",
       "spotify:track:0JXXNGljqupsJaZsgSbMZV",
       "spotify:track:00pOvRr0YGhRQfoY6nSPm9",
       "spotify:track:5UNo2nitxVTkBA9QYmnHJx",
-      "spotify:track:6McT4l96SWJIfeGtxsQw15",
       "spotify:track:0vkT3Lz1Ojv1pTmyfdaHlE",
       "spotify:track:5xHbllWdvBHs6LGAWVk3Hl",
       "spotify:track:3e90JC8EKLsSDUHmPpxkfp",
@@ -16767,7 +17345,6 @@
       "spotify:track:1Du1gIiBziiR6SUx3gnSvr",
       "spotify:track:5KJwFcJc0m1u4F8mVkwT5Y",
       "spotify:track:0LDuxGpxvtnfERsY0aVSC5",
-      "spotify:track:5AGQSF0ytihJyt96K5vW9d",
       "spotify:track:1SVhTS4l0sLFsP2Abme05l",
       "spotify:track:3SZqA7rQvROJsCbUu2v0xa",
       "spotify:track:7zoVtzzASRtacCvgQKLFaS",
@@ -16779,27 +17356,11 @@
       "spotify:track:3lcC9CnN7Rpo1ugATzmYjY",
       "spotify:track:7uKcScNXuO3MWw6LowBjW1",
       "spotify:track:1UsPflAuWTNteFUPJAJe8E",
-      "spotify:track:1P2g6CN7xWsm8A2CsLHXxP"
+      "spotify:track:1P2g6CN7xWsm8A2CsLHXxP",
+      "spotify:track:4aTgB7wv2my0zci7gOqa5A",
+      "spotify:track:0tGhQm627q0UTFXCwkgrJg"
     ],
     "curator_queue": [
-      {
-        "track": {
-          "uri": "spotify:track:2AxxfzxsozTmBL2qUPQVRX",
-          "name": "savior",
-          "artists": "Novulent",
-          "added_at": "2026-10-05T14:06:35Z",
-          "source_tags": [
-            "current"
-          ],
-          "current_position": 106,
-          "popularity": null,
-          "release_date": "2023-10-14"
-        },
-        "song_key": "novulent::savior",
-        "nominated_at": "2026-10-05T14:06:35+00:00",
-        "observed_at": "2026-10-05T21:50:53.057626+00:00",
-        "eligible_week": "2026-10-12"
-      },
       {
         "track": {
           "uri": "spotify:track:6aWR7XlrJ5bveVG5YuIWpW",
@@ -16889,24 +17450,6 @@
         "nominated_at": "2026-11-12T17:22:02+00:00",
         "observed_at": "2026-11-13T18:20:56.752306+00:00",
         "eligible_week": "2026-11-16"
-      },
-      {
-        "track": {
-          "uri": "spotify:track:1zZ7vl1amOLI4GE5oUn0YB",
-          "name": "BAGDAD - Cap.7: Liturgia",
-          "artists": "ROSAL\u00cdA",
-          "added_at": "2026-11-28T23:06:40Z",
-          "source_tags": [
-            "current"
-          ],
-          "current_position": 101,
-          "popularity": null,
-          "release_date": "2018-11-02"
-        },
-        "song_key": "rosal\u00eda::bagdad",
-        "nominated_at": "2026-11-28T23:06:40+00:00",
-        "observed_at": "2026-12-01T05:33:39.218783+00:00",
-        "eligible_week": "2026-11-30"
       },
       {
         "track": {
@@ -17151,7 +17694,7 @@
     ],
     "weekly_budget": {
       "week": "2026-W49",
-      "used": 0
+      "used": 15
     },
     "featured_weeks": {
       "spotify:track:0KDgGJf3DYJNzXDIlmRtxJ": {
@@ -17283,16 +17826,16 @@
         "streak": 1
       },
       "spotify:track:6YPqcB7p4P2YQhsqjX9Kal": {
-        "week": "2026-11-23",
-        "streak": 1
+        "week": "2026-11-30",
+        "streak": 2
       },
       "spotify:track:08DdQe8ybw5ya8ZMeYXkIu": {
         "week": "2026-11-09",
         "streak": 2
       },
       "spotify:track:2Ike8PM0QWeAMeBxM8b7pY": {
-        "week": "2026-11-23",
-        "streak": 1
+        "week": "2026-11-30",
+        "streak": 2
       },
       "spotify:track:3GbhZOGi7PIDNhtTlPHPk2": {
         "week": "2026-11-09",
@@ -17319,8 +17862,8 @@
         "streak": 1
       },
       "spotify:track:3V1MhUIvoXig2YrrBg0gJH": {
-        "week": "2026-11-23",
-        "streak": 1
+        "week": "2026-11-30",
+        "streak": 2
       },
       "spotify:track:0sVAsg0GP4JZHKn1Ohsiw0": {
         "week": "2026-11-16",
@@ -17347,12 +17890,12 @@
         "streak": 2
       },
       "spotify:track:4IAWZw00ZI9DLKDjesx86u": {
-        "week": "2026-11-23",
-        "streak": 1
+        "week": "2026-11-30",
+        "streak": 2
       },
       "spotify:track:4I2YjaR8hxlV2He2diJN4E": {
-        "week": "2026-11-23",
-        "streak": 1
+        "week": "2026-11-30",
+        "streak": 2
       },
       "spotify:track:4JKUjx4Ehx2b9NRylEUD0w": {
         "week": "2026-11-23",
@@ -17364,6 +17907,26 @@
       },
       "spotify:track:6zSpb8dQRaw0M1dK8PBwQz": {
         "week": "2026-11-23",
+        "streak": 1
+      },
+      "spotify:track:1zZ7vl1amOLI4GE5oUn0YB": {
+        "week": "2026-11-30",
+        "streak": 1
+      },
+      "spotify:track:2Etr2lwZnCK491mU5dHIDD": {
+        "week": "2026-11-30",
+        "streak": 1
+      },
+      "spotify:track:6McT4l96SWJIfeGtxsQw15": {
+        "week": "2026-11-30",
+        "streak": 1
+      },
+      "spotify:track:5AGQSF0ytihJyt96K5vW9d": {
+        "week": "2026-11-30",
+        "streak": 1
+      },
+      "spotify:track:4hqYSmz7ZNXPJwhiNDV3hb": {
+        "week": "2026-11-30",
         "streak": 1
       }
     },
@@ -17442,7 +18005,7 @@
         "note": "Explicit user ratings; opening order chosen editorially, not inferred from user drag events."
       }
     ],
-    "last_major_week": "2026-W48"
+    "last_major_week": "2026-W49"
   },
   "schema_version": 2,
   "target_playlist_id": "3P9XkucRpg9Naz8cGyZOpW"
